@@ -1,7 +1,7 @@
 ---
 title: "MOC — Elements Index"
 date_created: 2026-07-29
-date_modified: 2026-07-29
+date_modified: 2026-11-29
 tags: [moc, index, elements]
 status: evergreen
 ---
