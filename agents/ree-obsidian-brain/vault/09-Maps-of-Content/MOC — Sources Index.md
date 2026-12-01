@@ -1,7 +1,7 @@
 ---
 title: "MOC — Sources Index"
 date_created: 2026-07-29
-date_modified: 2026-07-29
+date_modified: 2026-12-01
 tags: [moc, index, sources]
 status: seed
 ---
@@ -31,3 +31,6 @@ status: seed
 
 ## Related
 - [[MOC — REE Master Index]]
+
+## Recently Added — 2026-12-01
+- [[USGS Critical Minerals Report]]

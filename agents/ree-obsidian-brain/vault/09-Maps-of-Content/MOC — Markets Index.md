@@ -1,7 +1,7 @@
 ---
 title: "MOC — Markets Index"
 date_created: 2026-07-29
-date_modified: 2026-07-29
+date_modified: 2026-12-01
 tags: [moc, index, markets]
 status: seed
 ---
@@ -42,3 +42,22 @@ status: seed
 ## Related
 - [[MOC — REE Master Index]]
 - [[MOC — Projects Index]] — supply pipeline
+
+## Recently Added — 2026-12-01
+- [[Australia REE Supply]]
+- [[China REE Supply]]
+- [[EV Motor Demand]]
+- [[Fiber Lasers]]
+- [[Fiber Optics]]
+- [[Global REE Production 2025]]
+- [[India REE Supply]]
+- [[MRI Applications]]
+- [[NdFeB Magnets]]
+- [[Permanent Magnet Demand]]
+- [[Phosphor Demand]]
+- [[REE Demand Forecast 2025-2035]]
+- [[REE Price Hierarchy]]
+- [[SmCo Magnets]]
+- [[Supply Chain Vulnerability Index]]
+- [[USA REE Supply]]
+- [[Wind Turbine Demand]]

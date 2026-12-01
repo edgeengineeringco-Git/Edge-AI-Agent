@@ -1,7 +1,7 @@
 ---
 title: "MOC — Concepts Index"
 date_created: 2026-07-29
-date_modified: 2026-07-29
+date_modified: 2026-12-01
 tags: [moc, index, concepts]
 status: seed
 ---
@@ -13,7 +13,7 @@ status: seed
 - [[Lanthanide Contraction]] — Controls mineral site preference
 - [[Ce Anomaly]] — Redox indicator
 - [[Eu Anomaly]] — Feldspar fractionation indicator
-- [[Y/Ho Ratio]] — Marine vs. terrestrial fingerprint
+- [[Y-Ho Ratio|Y/Ho Ratio]] — Marine vs. terrestrial fingerprint
 
 ## Grade & Resource Calculations
 - [[TREO Calculation]] — Total Rare Earth Oxide
@@ -34,3 +34,24 @@ status: seed
 
 ## Related
 - [[MOC — REE Master Index]]
+
+## Recently Added — 2026-12-01
+- [[Allanite]]
+- [[Aluminum Alloys]]
+- [[Arc Melting]]
+- [[CREO Calculation]]
+- [[Ce Anomaly]]
+- [[Chondrite Normalization]]
+- [[Curie Temperature]]
+- [[Cut-Off Grades]]
+- [[Eu Anomaly]]
+- [[Eudialyte]]
+- [[Fluorapatite]]
+- [[HREO Calculation]]
+- [[IVL Environmental Assessments]]
+- [[Lanthanide Contraction]]
+- [[Magnetic Susceptibility]]
+- [[Radioactivity in REE Deposits]]
+- [[TREO Calculation]]
+- [[WikiLinks]]
+- [[Y-Ho Ratio]]

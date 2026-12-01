@@ -1,7 +1,7 @@
 ---
 title: "MOC — Processing Index"
 date_created: 2026-07-29
-date_modified: 2026-07-29
+date_modified: 2026-12-01
 tags: [moc, index, processing]
 status: seed
 ---
@@ -37,3 +37,15 @@ status: seed
 ## Related
 - [[MOC — REE Master Index]]
 - [[MOC — Deposits Index]] — ore types dictate processing route
+
+## Recently Added — 2026-12-01
+- [[Bastnäsite Flotation]]
+- [[In-Situ Leaching]]
+- [[Ion Exchange]]
+- [[Molten Salt Electrolysis]]
+- [[Monazite Gravity Separation]]
+- [[Oxalate Precipitation]]
+- [[Re-leach + Re-precipitate]]
+- [[Selective Precipitation]]
+- [[Solvent Extraction]]
+- [[Xenotime Recovery]]

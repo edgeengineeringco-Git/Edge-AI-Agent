@@ -1,7 +1,7 @@
 ---
 title: "MOC — Deposits Index"
 date_created: 2026-07-29
-date_modified: 2026-07-29
+date_modified: 2026-12-01
 tags: [moc, index, deposits]
 status: evergreen
 ---
@@ -49,3 +49,12 @@ status: evergreen
 - [[MOC — REE Master Index]]
 - [[MOC — Projects Index]] — specific mines and developments
 - [[MOC — Exploration Index]] — how to find these deposits
+
+## Recently Added — 2026-12-01
+- [[Australia REE Resources]]
+- [[Carbonatite Exploration Model]]
+- [[Hydrothermal Exploration Model]]
+- [[IAC Clay Exploration Model]]
+- [[Laterite Deposits]]
+- [[MOC — Australia Deposits]]
+- [[Placer Exploration Model]]

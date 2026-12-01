@@ -1,7 +1,7 @@
 ---
 title: "MOC — Exploration Index"
 date_created: 2026-07-29
-date_modified: 2026-07-29
+date_modified: 2026-12-01
 tags: [moc, index, exploration]
 status: seed
 ---
@@ -35,3 +35,13 @@ status: seed
 ## Related
 - [[MOC — REE Master Index]]
 - [[MOC — Deposits Index]] — what to look for
+
+## Recently Added — 2026-12-01
+- [[Analytical Methods]]
+- [[Drone Surveys]]
+- [[Field QA-QC Checklist]]
+- [[Gamma-Ray Spectrometry]]
+- [[Sample Preparation]]
+- [[Soil Geochemistry]]
+- [[Stream Sediment Surveys]]
+- [[pXRF Sampling]]
