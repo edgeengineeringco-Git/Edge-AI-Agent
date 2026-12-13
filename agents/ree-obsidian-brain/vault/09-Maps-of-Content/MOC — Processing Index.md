@@ -1,7 +1,7 @@
 ---
 title: "MOC — Processing Index"
 date_created: 2026-07-29
-date_modified: 2026-07-29
+date_modified: 2026-12-13
 tags: [moc, index, processing]
 status: seed
 ---
