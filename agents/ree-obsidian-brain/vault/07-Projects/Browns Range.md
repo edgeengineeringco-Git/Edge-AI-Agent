@@ -1,7 +1,7 @@
 ---
 title: "Browns Range"
 date_created: 2026-07-29
-date_modified: 2026-07-29
+date_modified: 2026-12-27
 tags: [project, exploration, australia, hydrothermal, hree, ree]
 location: "Northern Territory, Australia"
 coordinates: "19.2°S, 130.0°E"

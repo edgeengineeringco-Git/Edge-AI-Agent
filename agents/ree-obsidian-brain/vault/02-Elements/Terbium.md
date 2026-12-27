@@ -1,7 +1,7 @@
 ---
 title: "Terbium"
 date_created: 2026-07-29
-date_modified: 2026-07-29
+date_modified: 2026-12-27
 tags: [element, hree, ree, magnet-ree, critical]
 symbol: Tb
 atomic_number: 65

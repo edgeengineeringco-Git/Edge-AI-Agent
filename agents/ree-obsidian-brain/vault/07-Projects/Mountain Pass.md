@@ -1,7 +1,7 @@
 ---
 title: "Mountain Pass"
 date_created: 2026-07-29
-date_modified: 2026-07-29
+date_modified: 2026-12-27
 tags: [project, mine, usa, carbonatite, ree]
 location: "California, USA"
 coordinates: "35.47°N, 115.55°W"

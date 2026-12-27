@@ -1,7 +1,7 @@
 ---
 title: "REE Market Overview — July 2026"
 date_created: 2026-07-29
-date_modified: 2026-07-29
+date_modified: 2026-12-27
 tags: [market, prices, demand, supply-chain, quarterly-update]
 status: seed
 ---
@@ -19,6 +19,8 @@ status: seed
 | Ce oxide | 0.8-1.0 | ↓ 2% |
 | Sc oxide (99.9%) | 3,800-4,200 | → stable |
 | Y oxide | 8-10 | → stable |
+
+> Canonical source note: [[Rare Earth Elements — July 2026 Market Review]] | Price tiers: [[REE Price Hierarchy]]
 
 ## Market Highlights
 
@@ -46,5 +48,7 @@ status: seed
 
 ## Related
 - [[MOC — REE Master Index]]
-- [[MOC — Markets]]
+- [[MOC — Markets Index]]
+- [[MOC — Sources Index]]
+- [[Rare Earth Elements — July 2026 Market Review]]
 - [[07-Projects/Mountain Pass]]

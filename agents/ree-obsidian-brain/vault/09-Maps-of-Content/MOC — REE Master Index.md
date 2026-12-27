@@ -1,7 +1,7 @@
 ---
 title: "MOC — REE Master Index"
 date_created: 2026-07-29
-date_modified: 2026-07-29
+date_modified: 2026-12-27
 tags: [moc, index, ree]
 status: evergreen
 ---
@@ -39,13 +39,15 @@ The central hub for the Rare Earth Element knowledge vault. This note bridges al
 ## Quick Reference
 
 ### Critical Magnet REEs
-| Element | Symbol | Criticality | Price ~USD/kg |
+| Element | Symbol | Criticality | Price ~USD/kg (Q2 2026) |
 |---|---|---|---|
-| [[Neodymium]] | Nd | ★★★★★ | ~85 |
-| [[Praseodymium]] | Pr | ★★★★★ | ~80 |
-| [[Dysprosium]] | Dy | ★★★★★ | ~300 |
-| [[Terbium]] | Tb | ★★★★★ | ~850 |
-| [[Europium]] | Eu | ★★★★★ | ~350 |
+| [[Neodymium]] | Nd | ★★★★★ | 72–78 (NdPr oxide) |
+| [[Praseodymium]] | Pr | ★★★★★ | 72–78 (NdPr oxide) |
+| [[Dysprosium]] | Dy | ★★★★★ | 260–285 (Dy oxide) |
+| [[Terbium]] | Tb | ★★★★★ | 1,200–1,350 (Tb oxide) |
+| [[Europium]] | Eu | ★★★★★ | 300–850 (strategic tier) |
+
+> Price source: [[Rare Earth Elements — July 2026 Market Review]] · Full table: [[REE Price Hierarchy]]
 
 ### Global Production (2025)
 | Source | t/yr REO | HREO % |
@@ -57,4 +59,10 @@ The central hub for the Rare Earth Element knowledge vault. This note bridges al
 
 ---
 
-*Last curated: 2026-07-29*
+*Last curated: 2026-12-27*
+
+## Recently Added — 2026-12-27
+- [[Rare Earth Elements — July 2026 Market Review]] — canonical Q2 2026 market source note
+
+## Recently Added — 2026-12-01
+- [[MOC — Australia Deposits]]
