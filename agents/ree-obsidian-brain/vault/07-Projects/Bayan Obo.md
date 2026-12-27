@@ -1,7 +1,7 @@
 ---
 title: "Bayan Obo"
 date_created: 2026-07-29
-date_modified: 2026-07-29
+date_modified: 2026-12-27
 tags: [project, mine, china, carbonatite, ree]
 location: "Inner Mongolia, China"
 coordinates: "41.77°N, 109.97°E"

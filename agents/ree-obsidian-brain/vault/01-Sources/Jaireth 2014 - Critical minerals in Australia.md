@@ -1,7 +1,7 @@
 ---
 title: "Critical minerals in Australia: a review of the mineral potential of REE, Nb, Ta, Li, Co, Bi, Sb, Mo, W and graphite"
 date_created: 2026-07-29
-date_modified: 2026-07-29
+date_modified: 2026-12-27
 tags: [source, paper, critical-minerals, Australia, REE]
 doi: "10.11636/Record.2014.007"
 authors: ["Jaireth, S.", "Huston, D.L.", "Champion, D.C.", "Thorne, J.P.", "Raymond, O.L."]
@@ -31,15 +31,16 @@ This comprehensive review assesses Australia's mineral potential for 10 critical
 - Heavy mineral sand deposits in the Murray Basin and Eucla Basin contain significant monazite resources
 
 ## Atomic Notes Extracted
-- [[Australia REE Resources]]
-- [[Mount Weld]]
-- [[Carbonatite Deposits]]
-- [[Ion-Adsorption Clay Deposits]]
-- [[Placer Monazite Deposits]]
+- [[Australia REE Resources]] — carbonatite, heavy mineral sands, and weathered-granite ionic clay endowment
+- [[Mount Weld]] — >40 Mt at ~15% TREO, one of the world's highest-grade REE deposits
+- [[Carbonatite Deposits]] — Mount Weld, OLADE, Gifford Creek, Mordor Complex
+- [[Ion-Adsorption Clay Deposits]] — HREE-enriched weathered granites in NSW and Queensland
+- [[Placer Monazite Deposits]] — Murray Basin and Eucla Basin heavy mineral sands
 
 ## Related
 - [[MOC — REE Master Index]]
 - [[MOC — Australia Deposits]]
+- [[MOC — Sources Index]]
 - [[03-Deposits/Carbonatite Deposits]]
 - [[07-Projects/Mountain Pass]]
 

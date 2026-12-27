@@ -1,7 +1,7 @@
 ---
 title: "Europium"
 date_created: 2026-07-29
-date_modified: 2026-07-29
+date_modified: 2026-12-27
 tags: [element, lree, ree, critical]
 symbol: Eu
 atomic_number: 63

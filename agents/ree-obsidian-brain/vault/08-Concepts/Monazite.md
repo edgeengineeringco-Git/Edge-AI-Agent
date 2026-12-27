@@ -1,7 +1,7 @@
 ---
 title: "Monazite"
 date_created: 2026-07-29
-date_modified: 2026-07-29
+date_modified: 2026-12-27
 tags: [concept, mineral, ree, lree, placer, radioactive]
 formula: "(Ce,La,Nd,Th)PO₄"
 status: seed

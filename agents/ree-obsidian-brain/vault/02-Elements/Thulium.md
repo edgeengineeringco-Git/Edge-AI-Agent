@@ -1,7 +1,7 @@
 ---
 title: "Thulium"
 date_created: 2026-07-29
-date_modified: 2026-07-29
+date_modified: 2026-12-27
 tags: [element, hree, ree, critical]
 symbol: Tm
 atomic_number: 69

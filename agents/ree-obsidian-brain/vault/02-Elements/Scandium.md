@@ -1,7 +1,7 @@
 ---
 title: "Scandium"
 date_created: 2026-07-29
-date_modified: 2026-07-29
+date_modified: 2026-12-27
 tags: [element, ree-like, ree, critical]
 symbol: Sc
 atomic_number: 21
