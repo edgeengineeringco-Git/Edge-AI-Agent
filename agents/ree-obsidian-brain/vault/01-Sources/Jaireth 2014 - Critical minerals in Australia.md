@@ -41,8 +41,8 @@ This comprehensive review assesses Australia's mineral potential for 10 critical
 - [[MOC — REE Master Index]]
 - [[MOC — Australia Deposits]]
 - [[MOC — Sources Index]]
-- [[03-Deposits/Carbonatite Deposits]]
-- [[07-Projects/Mountain Pass]]
+- [[Carbonatite Deposits]]
+- [[Mountain Pass]]
 
 ## Notes
 

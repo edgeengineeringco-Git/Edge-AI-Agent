@@ -1,7 +1,7 @@
 ---
 title: "MOC — Projects Index"
 date_created: 2026-07-29
-date_modified: 2026-12-27
+date_modified: 2027-01-01
 tags: [moc, index, projects]
 status: seed
 ---

@@ -1,7 +1,7 @@
 ---
 title: "MOC — REE Master Index"
 date_created: 2026-07-29
-date_modified: 2026-12-27
+date_modified: 2027-01-01
 tags: [moc, index, ree]
 status: evergreen
 ---
@@ -9,6 +9,8 @@ status: evergreen
 # MOC — REE Master Index
 
 The central hub for the Rare Earth Element knowledge vault. This note bridges all domains.
+
+All domain indexes link back here; use this note as the entry point for navigation.
 
 ## 📊 Elements
 → [[MOC — Elements Index]] — All 17 lanthanides + Scandium + Yttrium
