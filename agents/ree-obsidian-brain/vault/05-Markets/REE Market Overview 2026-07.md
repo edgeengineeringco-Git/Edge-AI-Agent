@@ -51,4 +51,4 @@ status: seed
 - [[MOC — Markets Index]]
 - [[MOC — Sources Index]]
 - [[Rare Earth Elements — July 2026 Market Review]]
-- [[07-Projects/Mountain Pass]]
+- [[Mountain Pass]]

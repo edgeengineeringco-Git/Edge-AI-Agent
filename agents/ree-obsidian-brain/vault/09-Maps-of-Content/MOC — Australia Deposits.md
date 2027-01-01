@@ -1,7 +1,7 @@
 ---
 title: "MOC — Australia Deposits"
 date_created: 2026-12-01
-date_modified: 2026-12-27
+date_modified: 2027-01-01
 tags: [moc, index, australia]
 status: seed
 ---
